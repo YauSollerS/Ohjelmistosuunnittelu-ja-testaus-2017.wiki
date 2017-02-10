@@ -82,6 +82,8 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 | REQ004 | palauteen anto mahdollisuus | Mikä osa-alue | Kaikki käyttäjät | 
 | REQ005 | jos palvelu crashaa, käyttäjälle aukea ilmoitus josta hän voi ilmoittaa crashista palvelutarjoajalle | Mikä osa-alue | Kaikki käyttäjät | 
 | REQ006 | Ruotsin kielinen arviointi mahdollisuus | Mikä osa-alue | Ruotsinkieliset käyttäjät | 
+| REQ007 | Isommat click ruudut  (vaikka saman kokoiset kuin punaiset alueet jotka tulevat kun valitaan vaihtoehto) | Mikä osa-alue | Kaikki käyttäjät | 
+| REQ008 | print | Mikä osa-alue | Kaikki käyttäjät | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
