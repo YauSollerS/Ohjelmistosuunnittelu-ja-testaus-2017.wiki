@@ -91,9 +91,9 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Ei lagaa | Suorituskyky | Host | 
+| REQ00x | Tulosta arviointi 5 sekunissa | Suorituskyky | Host | 
+| REQ00x | Ei crashaa | Suorituskyky | Host | 
 
 ### Luotettavuus?
 
@@ -101,9 +101,9 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Lasekee ka oikein | Luotettavuus | Palvelutarjoaja | 
+| REQ00x | Antaa todenmukaisen palauteen | Luotettavuus | Palvelutarjoaja | 
+| REQ00x | Jos palvelu kaatuu, tiedot ei katoa | Luotettavuus | Palvelutarjoaja | 
 
 
 ### Tietoturva?
