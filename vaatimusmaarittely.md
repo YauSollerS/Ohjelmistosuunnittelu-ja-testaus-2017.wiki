@@ -112,12 +112,12 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Ulkpuoliset ei saa toisten arvionteja käsiin | Tietoturva | Host | 
+| REQ00x | Ulkopuoliset ei saa toisten henk.koht. tietoja käsiin | Tietoturva | Host | 
+| REQ00x | Tietoja ei tallenneta julkisesti | Tietoturva | Host | 
+| REQ00x | Palvelulle jokin "virustorjunta" ettei vakoiluohjelmilla tms. saada toisten tietoja käsiin | Tietoturva | Host | 
+| REQ00x | Palvelun tulee saada joltain palvelulta "tietoturvallisesti luotettavan" -palvelun titteli | Tietoturva | Host | 
+| REQ00x | Palvelusta ei tule viruksia | Tietoturva | Host | 
 
 ### Käytettävyys
 
