@@ -76,11 +76,11 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | sign in mahdollisuus | Mikä osa-alue | Kaikki käyttäjät | 
+| REQ002 | login mahdollisuus | Mikä osa-alue | Kaikki käyttäjät | 
+| REQ003 | käyttö ilman login | Mikä osa-alue | Kaikki käyttäjät | 
+| REQ004 | palauteen anto mahdollisuus | Mikä osa-alue | Kaikki käyttäjät | 
+| REQ005 | jos palvelu crashaa, käyttäjälle aukea ilmoitus josta hän voi ilmoittaa crashista palvelutarjoajalle | Mikä osa-alue | Kaikki käyttäjät | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -91,7 +91,7 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Ei lagaa | Suorituskyky | Host | 
+| REQ00x | Ei lagaa (vasteaika 1 ms) | Suorituskyky | Host | 
 | REQ00x | Tulosta arviointi 5 sekunissa | Suorituskyky | Host | 
 | REQ00x | Ei crashaa | Suorituskyky | Host | 
 
@@ -101,7 +101,7 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Lasekee ka oikein | Luotettavuus | Palvelutarjoaja | 
+| REQ00x | Lasekee keskiarvo 2desimaalin tarkkuudella | Luotettavuus | Palvelutarjoaja | 
 | REQ00x | Antaa todenmukaisen palauteen | Luotettavuus | Palvelutarjoaja | 
 | REQ00x | Jos palvelu kaatuu, tiedot ei katoa | Luotettavuus | Palvelutarjoaja | 
 
