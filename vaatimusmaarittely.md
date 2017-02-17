@@ -139,7 +139,7 @@ Olli Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja 
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+![](http://imgur.com/a/UCtBq)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
