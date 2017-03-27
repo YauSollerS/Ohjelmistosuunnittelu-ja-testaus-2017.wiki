@@ -88,8 +88,13 @@ Hän on palvelun luoja, joka ottaa palautetta vastaan ja tekee ohjelmaa oikeaan 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+**Use Case 1, Opinnäytetyön version 0,99 palautus**
+![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Usecase2.jpg?raw=true)
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+**Use Case 2, Opinnäytetyön palautus**
+![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Usecase1.jpg?raw=true)
+
+
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
