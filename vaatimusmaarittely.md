@@ -40,6 +40,27 @@ Pekka Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+####Tilaajat
+Tilaajat ovat opiskelijoita ja opettajia jotka käyttävät Karon luomaa palvelua. Opettaja arvioi ohjelmalla opinnäytetyöt ja oppilaat saavat palautetta. Oppilaat tekevät itsearviointia ohjelmalla.
+
+Tilaja 1 - Pekka Opeskelija - helppo opiskelija.
+Tilaja 2 - Jukko Puukkonen - vaikea opiskelija.
+
+####Koulutusvastaava
+
+Koulutusvastaava hyväksyy opinnäytetyön aiheen ja on oleellinen, mutta pieni osa palvelun luomis prosessia.
+
+####Ohjaajat
+
+Ohjaajat valvoo opinnäytetyön tekoa, tarkastaa sen ennen arvioiden antoa, ja sitten arvioi opinnäytetyö.
+
+####Vertainen
+
+Vertainen arvio karon ohjelman ja antaa hänelle tästä arvosanan.
+
+####Palvelunkehittäjä (Karo)
+
+Hän on palvelun luoja, joka ottaa palautetta vastaan ja tekee ohjelmaa oikeaan suuntaan.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
