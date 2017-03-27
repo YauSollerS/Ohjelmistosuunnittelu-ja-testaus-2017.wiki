@@ -1,26 +1,22 @@
 ## Opinnäytetyön version 0.99 palautus 
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
-
 ## Kuva
 
 ![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Usecase2.jpg?raw=true)
 
 
 
+###Laatija	Baikou Yauheni.
 
-###Laatija	Kirjataan laatijan nimi.
-
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 16.03.2017 / versio 0.3
+  * Tiedoston palautus ja hyväksyminen prosessi.
+  
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	Opiskelija 1	Luku- ja kirjoitusoikeudet
+  * rooli 2	Ohjaaja	        Luku- ja kirjoitusoikeudet
+  * rooli 3	Koulutusvastava	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
