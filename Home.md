@@ -7,11 +7,11 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://pngimg.com/upload/fish_PNG10538.png)
+![](https://peda.net/jyvaskyla/lohikoskenkoulu/oppiminen/arviointi/arviointi-png:file/photo/2ab122a0e25abe6325a6f4e7845fff9a99b9a194/arviointi.png)
 
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
+* K8792
+* Versionumero 0.5.3
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
