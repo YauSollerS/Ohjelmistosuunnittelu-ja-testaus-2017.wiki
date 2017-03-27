@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://peda.net/jyvaskyla/lohikoskenkoulu/oppiminen/arviointi/arviointi-png:file/photo/2ab122a0e25abe6325a6f4e7845fff9a99b9a194/arviointi.png)
+![](https://www.markinst.fi/SiteCollectionImages/blogi/Mauri_nayttotutkinnon_arvioinnin_uudistaminen_042015.jpg)
 
 
 ### Tiedot
