@@ -25,10 +25,11 @@
 
 ### Vaatimusmäärittelytyön tilaaja
 
- 
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
+Baikou Yauheni, Opiskelikja
 
 ## Asiakastarina
 
