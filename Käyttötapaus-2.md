@@ -9,32 +9,32 @@
 ###Laatija	Baikou Yauheni.
 
   * 16.03.2017 / versio 0.3
-  * Tiedoston palautus ja hyväksyminen prosessi.
+  * Tiedoston hyväksyminen ja ilmoitus prosessi koulutusvastaavan näkökulmasta.
   
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	Opiskelija 1	Luku- ja kirjoitusoikeudet
-  * rooli 2	Ohjaaja	        Luku- ja kirjoitusoikeudet
-  * rooli 3	Koulutusvastava	Kaikki oikeudet
+  * rooli 1	Kouluvastaava	Luku- ja kirjoitusoikeudet
+  * rooli 2	Ohjaaja1 ja 2	Luku- ja kirjoitusoikeudet
+  * rooli 3	Vertaisarvioija	Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
-  * Opiskelija halua lähettää opinnäytetyön version 0.99 tarkastelemaan ohjaajalle. Että sitten hänellä on mahdollisuus lähettää sen lopulliseen arvioimaan.
+  * Koulutusvastaava sai opinnäytetyön 0.99 version tarkistamaan. Hän voi hyväksy sen arvioimaan ja lähettä ilmoitukset kaikille arvioitsijaosapuolille.
   
 ### Käyttötapauksen kuvaus
 
-  * 1	Opiskelija valitse sopiva tiedosto painamalla "Lisää opinnäytetyö". (P1)
-  * 2	Kun tiedosto on valittu, opiskelija painaa "Lähetä" -nappia ja opinnäytetyö latautuu järjestelmään. 
-  * 3	Ohjaajalle tule ilmoitus että joku opiskelija läheti opinnäytetyö. Hän lukea sen. Jos hän ei hyväksy sen , hän paina "Ei hyväksytty". Ja  opinnäytetyö menee takaisin opiskelijalle. Ja  hän tekee korjaukset ja sitten uudistaan lähettää sen opettajalle.
-  * 4	Sitten opettaja voi hyväksy opinnäytetyö painamalla "Hyväksytty". 
-  * 5	Sen jalkeen, koulutusvastaava sai ilmoitus, ja hän tarkista opinnäytetyön ja painamalla "Hyväksyty" työ menee eteenpäin arvioimaan.
+  * 1	Koulutusvastaava kirjautuu järjestelmään
+  * 2	Koulutusvastaava voi hyväksy opinnäytetyön 0.99 version painamalla "Hyväksy" tai voi "Ei hyväksy". 
+  * 3	Kun opinnäytetyö on hyväksytty, opinnäytetyö latautuu järjestelmään.
+  * 4	Kaikille arvioitsijaosapuolille lähtee ilmoitus. 
+  
 
 ### Poikkeukset
  
    * P1	
 
-Tiedosto on väärin muoto. (Vain PDF tai Word on mahdollisuus)
+Ilmoistus ei mene. Ohjelmaa kysy kokeila vielä kerran.
 
 
 	
@@ -44,5 +44,5 @@ Opinnäytetyö on palvelussa valmiina arviointia varten.
 
 ### Käyttötiheys	
 
- Muutoksia tehdään n.3/päivässä
+Muutoksia ei mahdollista.
 
