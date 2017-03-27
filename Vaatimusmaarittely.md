@@ -93,8 +93,8 @@ Hän on palvelun luoja, joka ottaa palautetta vastaan ja tekee ohjelmaa oikeaan 
 
 [Käyttötapaus 1 kuvaus](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/K%C3%A4ytt%C3%B6tapaus-1)
 
-**Use Case 2, Opinnäytetyön palautus**
-![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Usecase1.jpg?raw=true)
+**Use Case 2, Opinnäytetyön lähettäminen arvioimaan**
+![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Usecase3.jpg?raw=true)
 
 
 
