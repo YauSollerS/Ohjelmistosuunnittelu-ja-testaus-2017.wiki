@@ -79,7 +79,7 @@ Hän on palvelun luoja, joka ottaa palautetta vastaan ja tekee ohjelmaa oikeaan 
 1. Ohjaja 1, Ohjaaja 2, Vertaisarvioija
 1. Koulutusvastaava
 
-![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Sidosryhmakartta.jpg?raw=true)
+![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Sidosryhmakuva.jpg?raw=true)
 
 ## Asiakaspolku (Customer Journey)
 
