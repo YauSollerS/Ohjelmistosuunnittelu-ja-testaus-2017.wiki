@@ -75,7 +75,7 @@ Hän on palvelun luoja, joka ottaa palautetta vastaan ja tekee ohjelmaa oikeaan 
 
 
 
-![](https://i.imgur.com/gyaRZTy.png)
+![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Sidosryhmakartta.jpg?raw=true)
 
 ## Asiakaspolku (Customer Journey)
 
