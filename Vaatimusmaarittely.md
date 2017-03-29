@@ -73,7 +73,11 @@ Hän on palvelun luoja, joka ottaa palautetta vastaan ja tekee ohjelmaa oikeaan 
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-
+**Sidosryhmät:**
+1. Opiskelija
+1. Tilaaja
+1. Ohjaja 1, Ohjaaja 2, Vertaisarvioija
+1. Koulutusvastaava
 
 ![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Sidosryhmakartta.jpg?raw=true)
 
