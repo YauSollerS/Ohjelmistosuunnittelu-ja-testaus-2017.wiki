@@ -83,8 +83,8 @@ Hän on palvelun luoja, joka ottaa palautetta vastaan ja tekee ohjelmaa oikeaan 
 
 ## Asiakaspolku (Customer Journey)
 
-
-![](https://i.imgur.com/LFQ8tOD.png)
+**Touchpoint**
+![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Touchpoint.jpg?raw=true)
 
 
 
