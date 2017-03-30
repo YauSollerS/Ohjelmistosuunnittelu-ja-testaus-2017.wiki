@@ -16,8 +16,7 @@ Varmistaa kirjautumisen toimivuus.
 
 ### Lähde testille
 
-* [Käyttötapaus 1](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/K%C3%A4ytt%C3%B6tapaus-1)
-* [Käyttötapaus 2](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/K%C3%A4ytt%C3%B6tapaus-2)
+* Ominaisuus: [Kirjautuminen](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Ominaisuus-B)
 * REQ002 login mahdollisuus, vaatimus
 * REQ016 Ulkopuoliset ei saa toisten henk.koht. tietoja käsiin, vatimus. (Eli toisen tunnuksilla ei voi kirjautua palveluun)
 
