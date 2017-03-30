@@ -27,8 +27,7 @@
   * 1	Koulutusvastaava kirjautuu järjestelmään
   * 2	Koulutusvastaava voi hyväksy opinnäytetyön 0.99 version painamalla "Hyväksy" tai voi "Ei hyväksy". 
   * 3	Kun opinnäytetyö on hyväksytty, opinnäytetyö latautuu järjestelmään.
-  * 4	Kaikille arvioitsijaosapuolille lähtee ilmoitus. 
-  
+  * 4	Ilmoitus tulee kaikille arvioitsijaosapuolille.
 
 ### Poikkeukset
  
