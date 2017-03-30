@@ -152,7 +152,7 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 
 
 
-![MockUP Linkki](https://www.fluidui.com/editor/live/livePreview/cF9mcElVdHU0TUs5dFBucjRNd3RXYXR2ZExYSnZaVVpXMg==)
+*[MockUP Linkki](https://www.fluidui.com/editor/live/livePreview/cF9mcElVdHU0TUs5dFBucjRNd3RXYXR2ZExYSnZaVVpXMg==)
 
 
 
