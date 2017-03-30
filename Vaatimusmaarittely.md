@@ -161,9 +161,9 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Tiedoston lisäminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) |  Tärkeä | |
-| [Kirjautuminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) |  Tärkeä | |
-| [Kielen vaihto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) |  Melko tärkeä | |
+| [Tiedoston lisäminen](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Ominaisuus-A) |  Tärkeä | |
+| [Kirjautuminen](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Ominaisuus-B) |  Tärkeä | |
+| [Kielen vaihto](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Ominaisuus-C) |  Melko tärkeä | |
 
 
 
@@ -172,9 +172,9 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
-| 1.1.201x [Tiedoston lisäminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Opinnäytetyön arviointi](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Kielen vaihto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| 1.1.201x [Tiedoston lisäminen](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Ominaisuus-A) | | |
+| 1.4.201x [Kirjautuminen](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Ominaisuus-B) | | |
+| 15.4.201x [Kielen vaihto](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Ominaisuus-C) | | |
 
 
 
