@@ -16,8 +16,7 @@ Yrittää kirjautu sisään oikean sähkopostin mukaan, mutta käytämällä vä
 
 ### Lähde testille
 
-* [Käyttötapaus 1](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/K%C3%A4ytt%C3%B6tapaus-1)
-* [Käyttötapaus 2](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/K%C3%A4ytt%C3%B6tapaus-2)
+* Ominaisuus: [Kirjautuminen](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Ominaisuus-B)
 * Vaatimus: REQ021 Väärin salasana saa vain 3 kertaa 5 min sisään
 
 
