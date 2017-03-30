@@ -21,6 +21,10 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Opiskelija halua kirjauttuu palveluun, jotta lähettää  opinnäytetyön arvioitavaksi.
 * Koulutusvastaava halua kirjautua palveluun, jotta hyväksyy opinnäytetyön arvioitavaksi.
 
+### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+
+![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Lisa.jpg?raw=true)
+
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
