@@ -1,4 +1,4 @@
-# Sidosryhmä 1, opiskelijat
+# Sidosryhmä 1, Helppo opiskelija
 
 
 ![](http://blog.blackboard.com/wp-content/uploads/student-at-laptop-717x359.png)
