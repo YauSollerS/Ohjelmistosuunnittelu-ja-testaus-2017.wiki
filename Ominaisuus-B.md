@@ -41,7 +41,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
+| [Testitapaus 1](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Testitapaus-1)  | [Use Case 1](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+[Use Case 2](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/K%C3%A4ytt%C3%B6tapaus-2)
+  |  |
 | [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
 
 
