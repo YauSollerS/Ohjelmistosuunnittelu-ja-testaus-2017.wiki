@@ -3,17 +3,17 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Testaus ja laadunvarmistus]()
+* [Asiakastarina](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Sidosryhm%C3%A4t-ja-profiilikuvaukset)
+* [Sidosryhmäkuva](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Sidosryhm%C3%A4kuva)
+* [Asiakaspolku](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Asiakaspolku)
+* [Yleinen käyttötapaus](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Yleinen-k%C3%A4ytt%C3%B6tapaus)
+* [Yleiset toiminnalliset vaatimukset](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Yleiset-toiminnalliset-vaatimukset)
+* [Yleiset ei-toiminnalliset vaatimukset](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Yleiset-ei-toiminnalliset-vaatimukset)
+* [Palvelu MockUp](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/MockUp)
+* [Tärkeimmät ominaisuudet](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/T%C3%A4rkeimm%C3%A4t-ominaisuudet)
+* [Julkaisun suunnitelma](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Julkaisun-suunnitelma)
+* [Testaus ja laadunvarmistus](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Testaus-ja-laadunvarmistus)
 
 
 ## Johdatus
