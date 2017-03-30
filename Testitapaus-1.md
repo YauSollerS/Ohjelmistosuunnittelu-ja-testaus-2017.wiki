@@ -16,9 +16,10 @@ Varmistaa kirjautumisen toimivuus.
 
 ### Lähde testille
 
-
-* REQ002 login mahdollisuus, ominaisuus
-* REQ016 Ulkopuoliset ei saa toisten henk.koht. tietoja käsiin, ominaisuus. (Eli toisen tunnuksilla ei voi kirjautua palveluun)
+* [Käyttötapaus 1](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+* [Käyttötapaus 2](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/K%C3%A4ytt%C3%B6tapaus-2)
+* REQ002 login mahdollisuus, vaatimus
+* REQ016 Ulkopuoliset ei saa toisten henk.koht. tietoja käsiin, vatimus. (Eli toisen tunnuksilla ei voi kirjautua palveluun)
 
 
 ### Testiaskeleet (Test Steps)
