@@ -40,9 +40,7 @@ Opiskelija Pekka halua lähettää hänen  opinnäytetyön versio 0.99 hyväksym
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-
+| [Testitapaus 3](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Testitapaus-3)  | Use Case 1  |  |
 
 ###  Aikataulu
 
