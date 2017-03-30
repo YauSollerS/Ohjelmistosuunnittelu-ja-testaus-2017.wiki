@@ -20,6 +20,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 Opiskelija Pekka halua lähettää hänen  opinnäytetyön versio 0.99 hyväksymiseen. Hänellä pitää lisätä sen tiedosto palveluun.
 
+### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+
+![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Lisa.jpg?raw=true)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
