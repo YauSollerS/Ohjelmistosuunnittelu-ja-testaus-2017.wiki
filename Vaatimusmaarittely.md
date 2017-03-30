@@ -162,8 +162,8 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
 | [Tiedoston lisäminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) |  Tärkeä | |
-| [Opinnäytetyön arviointi](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) |  Tärkeä | |
-| [Kielen vaihto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) |  Ei hyvin tärkeä | |
+| [Kirjautuminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) |  Tärkeä | |
+| [Kielen vaihto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) |  Melko tärkeä | |
 
 
 
