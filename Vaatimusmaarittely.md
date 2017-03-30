@@ -40,35 +40,12 @@ Pekka Opeskelija on opiskelija JAMKissa. Hän on neljännen vuoden opiskelija ja
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-### Tilaajat
-Tilaajat ovat opiskelijoita ja opettajia jotka käyttävät Karon luomaa palvelua. Opettaja arvioi ohjelmalla opinnäytetyöt ja oppilaat saavat palautetta. Oppilaat tekevät itsearviointia ohjelmalla.
-
-
-### Koulutusvastaava
-
-Koulutusvastaava hyväksyy opinnäytetyön aiheen ja on oleellinen, mutta pieni osa palvelun luomis prosessia.
-
-### Ohjaajat
-
-Ohjaajat valvoo opinnäytetyön tekoa, tarkastaa sen ennen arvioiden antoa, ja sitten arvioi opinnäytetyö.
-
-### Vertainen
-
-Vertainen arvio karon ohjelman ja antaa hänelle tästä arvosanan.
-
-### Palvelunkehittäjä (Karo)
-
-Hän on palvelun luoja, joka ottaa palautetta vastaan ja tekee ohjelmaa oikeaan suuntaan.
-
-### Sidosryhmä 1 - Tilajat
-
-* Tilaja 1 - Pekka Opeskelija - 23 vuotias, tietokonen intoilija - helppo opiskelija.
-* Tilaja 2 - Jukko Puukkonen - 27 vuotias, laiska mies - vaikea opiskelija.
-
-### Sidosryhmä 2 - Oppilaitoksen henkilökunta
-
-* Ohjaaja 1 - Liisa Ruokanen - 45 vuotias, ylpeä opettaja JAMKissa
-* Ohjaaja 2 - Mikko Sankari - 32 vuotias, nuori innokas opettaja JAMKissa
+* [Profiili 1](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Profiili-1)
+* [Profiili 2](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Profiili-2)
+* [Profiili 3](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Profiili-3)
+* [Profiili 4](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Profiili-4)
+* [Profiili 5](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Profiili-5)
+* [Profiili 6](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Profiili-6)
 
 
 ## Sidosryhmäkuva (Stakeholder map)
