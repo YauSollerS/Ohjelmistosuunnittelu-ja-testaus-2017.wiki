@@ -1,0 +1,1 @@
+![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Sidosryhmakuva.jpg?raw=true)
