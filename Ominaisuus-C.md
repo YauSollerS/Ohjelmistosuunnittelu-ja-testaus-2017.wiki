@@ -21,6 +21,11 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * Opiskelija parempi ymmärtää ruotsia, hän halua käyttää palvelun ruotsilla.
 * Ohjaaja Roope miettiä että monikielinen palvelu on parempi kuin yhden kielinen.
 
+### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+
+![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Kieli.jpg?raw=true)
+
+
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
