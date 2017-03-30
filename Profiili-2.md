@@ -1,6 +1,5 @@
-# Profiili 2
+# Sidosryhmä 2, Vaikea opiskelija
 
-## Sidosryhmä 2, Vaikea opiskelija
 
 ![](https://pbs.twimg.com/profile_images/451055527477641216/_8QEkNok.jpeg)
 
