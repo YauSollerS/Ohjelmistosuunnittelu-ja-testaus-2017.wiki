@@ -40,7 +40,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 4](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Testitapaus-4)  | Use Case 1  |  |
+| [Testitapaus 4](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Testitapaus-4)  | [Use Case 1](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/K%C3%A4ytt%C3%B6tapaus-1)  |  |
 
 
 
