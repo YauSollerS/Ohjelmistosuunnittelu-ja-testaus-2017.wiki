@@ -95,7 +95,7 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 | REQ006 | Ruotsin kielinen arviointi mahdollisuus | Mikä osa-alue | Ruotsinkieliset käyttäjät | 
 | REQ007 | Isommat click ruudut  (vaikka saman kokoiset kuin punaiset alueet jotka tulevat kun valitaan vaihtoehto) | Mikä osa-alue | Kaikki käyttäjät | 
 | REQ008 | print | Mikä osa-alue | Kaikki käyttäjät | 
-
+| REQ009 | ilmoitus lähettäminen | Mikä osa-alue | Kaikki käyttäjät | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
