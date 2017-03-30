@@ -126,23 +126,23 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Ulkpuoliset ei saa toisten arvionteja käsiin | Tietoturva | Host | 
-| REQ00x | Ulkopuoliset ei saa toisten henk.koht. tietoja käsiin | Tietoturva | Host | 
-| REQ00x | Tietoja ei tallenneta julkisesti | Tietoturva | Host | 
-| REQ00x | Palvelulle jokin "virustorjunta" ettei vakoiluohjelmilla tms. saada toisten tietoja käsiin | Tietoturva | Host | 
-| REQ00x | Palvelun tulee saada joltain palvelulta "tietoturvallisesti luotettavan" -palvelun titteli | Tietoturva | Host | 
-| REQ00x | Palvelusta ei tule viruksia | Tietoturva | Host | 
+| REQ015 | Ulkpuoliset ei saa toisten arvionteja käsiin | Tietoturva | Host | 
+| REQ016 | Ulkopuoliset ei saa toisten henk.koht. tietoja käsiin | Tietoturva | Host | 
+| REQ017 | Tietoja ei tallenneta julkisesti | Tietoturva | Host | 
+| REQ018 | Palvelulle jokin "virustorjunta" ettei vakoiluohjelmilla tms. saada toisten tietoja käsiin | Tietoturva | Host | 
+| REQ019 | Palvelun tulee saada joltain palvelulta "tietoturvallisesti luotettavan" -palvelun titteli | Tietoturva | Host | 
+| REQ020 | Palvelusta ei tule viruksia | Tietoturva | Host | 
 
 ### Käytettävyys
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Visuaalisesti luotettavan sivun näköinen | Käytettävyys | Palvelutarjoaja | 
-| REQ00x | Mahdollisiman yksin kertainen | Käytettävyys | Palvelutarjoaja | 
-| REQ00x | Palvelulle käyttöohjeet, joista mummokin osaisi käyttää palvelua | Käytettävyys | Palvelutarjoaja | 
-| REQ00x | Ei palvelua peittäviä mainoksia sivulle/palvelulle | Käytettävyys | Palvelutarjoaja | 
-| REQ00x | Ilmainen? | Käytettävyys | Palvelutarjoaja | 
+| REQ021 | Visuaalisesti luotettavan sivun näköinen | Käytettävyys | Palvelutarjoaja | 
+| REQ022 | Mahdollisiman yksin kertainen | Käytettävyys | Palvelutarjoaja | 
+| REQ023 | Palvelulle käyttöohjeet, joista mummokin osaisi käyttää palvelua | Käytettävyys | Palvelutarjoaja | 
+| REQ024 | Ei palvelua peittäviä mainoksia sivulle/palvelulle | Käytettävyys | Palvelutarjoaja | 
+| REQ025 | Ilmainen? | Käytettävyys | Palvelutarjoaja | 
 
 
 ## Palvelu MockUp-prototyyppi
