@@ -39,6 +39,12 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+**Sidosryhmät:**
+1. Opiskelija
+2. Tilaaja
+3. Ohjaja 1, Ohjaaja 2, Vertaisarvioija
+4. Koulutusvastaava
+
 * [Profiili 1](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Profiili-1)
 * [Profiili 2](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Profiili-2)
 * [Profiili 3](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/wiki/Profiili-3)
@@ -51,9 +57,9 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 
 **Sidosryhmät:**
 1. Opiskelija
-1. Tilaaja
-1. Ohjaja 1, Ohjaaja 2, Vertaisarvioija
-1. Koulutusvastaava
+2. Tilaaja
+3. Ohjaja 1, Ohjaaja 2, Vertaisarvioija
+4. Koulutusvastaava
 
 ![](https://github.com/YauSollerS/Ohjelmistosuunnittelu-ja-testaus-2017/blob/master/Sidosryhmakuva.jpg?raw=true)
 
