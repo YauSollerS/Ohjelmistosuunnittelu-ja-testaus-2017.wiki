@@ -18,28 +18,22 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
-
-### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+* Opiskelija parempi ymmärtää ruotsia, hän halua käyttää palvelun ruotsilla.
+* Ohjaaja Roope miettiä että monikielinen palvelu on parempi kuin yhden kielinen.
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* REQ006	Ruotsin kielinen arviointi mahdollisuus
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* REQ009	Ei lagaa (vasteaika 1 ms) (nopea kielen vaihto)
+* REQ0011	Ei crashaa (palvelu ei crashaa kilen vaihton takia)
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* ei ole
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
@@ -54,8 +48,3 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 | [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
 
 
-###  Aikataulu
-
-| Status | |
-|:----:|:----:|
-| Hyväksytty/ Hylätty | - |
