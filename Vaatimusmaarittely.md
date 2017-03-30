@@ -105,9 +105,9 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Ei lagaa (vasteaika 1 ms) | Suorituskyky | Host | 
-| REQ00x | Tulosta arviointi 5 sekunissa | Suorituskyky | Host | 
-| REQ00x | Ei crashaa | Suorituskyky | Host | 
+| REQ009 | Ei lagaa (vasteaika 1 ms) | Suorituskyky | Host | 
+| REQ0010 | Tulosta arviointi 5 sekunissa | Suorituskyky | Host | 
+| REQ0011 | Ei crashaa | Suorituskyky | Host | 
 
 ### Luotettavuus?
 
@@ -115,9 +115,9 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Lasekee keskiarvo 2desimaalin tarkkuudella | Luotettavuus | Palvelutarjoaja | 
-| REQ00x | Antaa todenmukaisen palauteen | Luotettavuus | Palvelutarjoaja | 
-| REQ00x | Jos palvelu kaatuu, tiedot ei katoa | Luotettavuus | Palvelutarjoaja | 
+| REQ0012 | Lasekee keskiarvo 2desimaalin tarkkuudella | Luotettavuus | Palvelutarjoaja | 
+| REQ0013 | Antaa todenmukaisen palauteen | Luotettavuus | Palvelutarjoaja | 
+| REQ0014 | Jos palvelu kaatuu, tiedot ei katoa | Luotettavuus | Palvelutarjoaja | 
 
 
 ### Tietoturva?
