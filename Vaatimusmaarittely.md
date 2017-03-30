@@ -132,6 +132,8 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 | REQ018 | Palvelulle jokin "virustorjunta" ettei vakoiluohjelmilla tms. saada toisten tietoja käsiin | Tietoturva | Host | 
 | REQ019 | Palvelun tulee saada joltain palvelulta "tietoturvallisesti luotettavan" -palvelun titteli | Tietoturva | Host | 
 | REQ020 | Palvelusta ei tule viruksia | Tietoturva | Host | 
+| REQ021 | Väärin salasana saa vain 3 kertaa 5 min sisään | Tietoturva | Host | 
+ 
 
 ### Käytettävyys
 
