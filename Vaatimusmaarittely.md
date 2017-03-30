@@ -152,10 +152,8 @@ Pekka Opeskelijaniemi on opiskelija JAMKissa. Hän on neljännen vuoden opiskeli
 
 
 
-![](http://i.imgur.com/IRAsS5n.png)
-![](http://i.imgur.com/vwGjJ3W.png)
-![](http://i.imgur.com/Uci0fHQ.png)
-![](http://i.imgur.com/2Zj4nYV.png)
+![MockUP Linkki](https://www.fluidui.com/editor/live/livePreview/cF9mcElVdHU0TUs5dFBucjRNd3RXYXR2ZExYSnZaVVpXMg==)
+
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
