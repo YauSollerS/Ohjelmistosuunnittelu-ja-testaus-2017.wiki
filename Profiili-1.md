@@ -1,23 +1,19 @@
-# Profiili X
+# Sidosryhmä 1, opiskelijat
 
-Keksi näitä lisää!
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+![](http://blog.blackboard.com/wp-content/uploads/student-at-laptop-717x359.png)
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+  * Jukka Oppilasniemi
+  * Jukka on 27 vuotias datanomi. 
+  * Hän valmistui muutama vuosi sitten Saimaan ammattiopisto. Nyt hän on Soneran myyntipäälikkö. Hän harrastaa jalkopalloa, tennis. Hän asuu Lappeenrannassa.
 
-  * Arvo: Uskalikot, vaikuttajat
+  * Arvo: aktiivinen
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Mahdollinen asiakas, Helppo opiskelija
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+ATK harastaja
