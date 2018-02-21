@@ -1,8 +1,5 @@
 # Ominaisuus Tiedoston lisääminen
 
-* Ominaisuuden vastuuhenkilö: Baikou Yauheni
-* Status (Ehdotus)
-
 ### Kuvaus
 
 Tiedoston lisääminen ja lähettäminen ovat hyvin tärkeä ominaisuuksia palvelussa. Esim. kun opiskelija halua lisätä opinnäytetyön versio 0.99.
